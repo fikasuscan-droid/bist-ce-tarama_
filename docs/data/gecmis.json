@@ -1,55 +1,5 @@
 [
  {
-  "sembol": "INTEM",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
-  "sembol": "ISYAT",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
-  "sembol": "JANTS",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
-  "sembol": "KBORU",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
-  "sembol": "KONYA",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
   "sembol": "KRTEK",
   "fiyat": NaN,
   "yon": "AL",
@@ -4998,5 +4948,55 @@
   "sistem": "tavan",
   "tarih": "2026-12-01",
   "zaman": "2026-12-01 05:51"
+ },
+ {
+  "sembol": "BRSAN",
+  "fiyat": 668.5,
+  "yon": "AL",
+  "tur": "DIP DONUS (6/6)",
+  "detay": "Mum + Diverjans + CiftDip + CE",
+  "sistem": "donus",
+  "tarih": "2026-12-01",
+  "zaman": "2026-12-01 05:55"
+ },
+ {
+  "sembol": "GRSEL",
+  "fiyat": 236.5,
+  "yon": "SAT",
+  "tur": "TEPE DONUS (4/6)",
+  "detay": "Diverjans + CiftTepe",
+  "sistem": "donus",
+  "tarih": "2026-12-01",
+  "zaman": "2026-12-01 05:55"
+ },
+ {
+  "sembol": "VAKBN",
+  "fiyat": 30.3,
+  "yon": "SAT",
+  "tur": "TEPE DONUS (3/6)",
+  "detay": "CiftTepe + Hacim",
+  "sistem": "donus",
+  "tarih": "2026-12-01",
+  "zaman": "2026-12-01 05:55"
+ },
+ {
+  "sembol": "YKBNK",
+  "fiyat": 32.92,
+  "yon": "SAT",
+  "tur": "TEPE DONUS (3/6)",
+  "detay": "Diverjans + Hacim",
+  "sistem": "donus",
+  "tarih": "2026-12-01",
+  "zaman": "2026-12-01 05:55"
+ },
+ {
+  "sembol": "KATMR",
+  "fiyat": 1.23,
+  "yon": "AL",
+  "tur": "DIP DONUS (3/6)",
+  "detay": "Diverjans + Hacim",
+  "sistem": "donus",
+  "tarih": "2026-12-01",
+  "zaman": "2026-12-01 05:55"
  }
 ]

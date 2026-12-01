@@ -1,48 +1,41 @@
 {
  "sistem": "donus",
- "zaman": "2026-11-27 23:35",
+ "zaman": "2026-12-01 05:55",
  "sinyaller": [
   {
-   "sembol": "GRSEL",
-   "fiyat": 232.7,
-   "yon": "SAT",
-   "tur": "TEPE DONUS (5/6)",
-   "detay": "Mum + Diverjans + CiftTepe"
+   "sembol": "BRSAN",
+   "fiyat": 668.5,
+   "yon": "AL",
+   "tur": "DIP DONUS (6/6)",
+   "detay": "Mum + Diverjans + CiftDip + CE"
   },
   {
-   "sembol": "TURGG",
-   "fiyat": 21.82,
+   "sembol": "GRSEL",
+   "fiyat": 236.5,
    "yon": "SAT",
    "tur": "TEPE DONUS (4/6)",
    "detay": "Diverjans + CiftTepe"
   },
   {
-   "sembol": "ASELS",
-   "fiyat": 315.0,
+   "sembol": "VAKBN",
+   "fiyat": 30.3,
    "yon": "SAT",
    "tur": "TEPE DONUS (3/6)",
-   "detay": "Mum + CiftTepe"
+   "detay": "CiftTepe + Hacim"
   },
   {
-   "sembol": "SAHOL",
-   "fiyat": 75.15,
+   "sembol": "YKBNK",
+   "fiyat": 32.92,
    "yon": "SAT",
    "tur": "TEPE DONUS (3/6)",
-   "detay": "Mum + CiftTepe"
+   "detay": "Diverjans + Hacim"
   },
   {
-   "sembol": "METRO",
-   "fiyat": 8.69,
-   "yon": "SAT",
-   "tur": "TEPE DONUS (3/6)",
-   "detay": "Diverjans + CE"
-  },
-  {
-   "sembol": "PKENT",
-   "fiyat": 105.0,
-   "yon": "SAT",
-   "tur": "TEPE DONUS (3/6)",
-   "detay": "Mum + Diverjans"
+   "sembol": "KATMR",
+   "fiyat": 1.23,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "Diverjans + Hacim"
   }
  ]
 }
