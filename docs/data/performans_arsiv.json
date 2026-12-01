@@ -1,61 +1,6 @@
 [
  {
   "sistem": "donus",
-  "sembol": "DOKTA",
-  "tarih": "2026-08-17",
-  "yon": "AL",
-  "fiyat": 22.5,
-  "t1": 1.51,
-  "t3": 8.44,
-  "t5": 6.04,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "EMKEL",
-  "tarih": "2026-08-17",
-  "yon": "AL",
-  "fiyat": 17.74,
-  "t1": -2.59,
-  "t3": -10.94,
-  "t5": -12.23,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "EUHOL",
-  "tarih": "2026-08-17",
-  "yon": "AL",
-  "fiyat": 11.16,
-  "t1": -0.0,
-  "t3": 3.05,
-  "t5": 3.76,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "HRKET",
-  "tarih": "2026-08-17",
-  "yon": "AL",
-  "fiyat": 105.8,
-  "t1": -3.5,
-  "t3": -5.01,
-  "t5": -5.86,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "ISFIN",
-  "tarih": "2026-08-17",
-  "yon": "AL",
-  "fiyat": 20.6,
-  "t1": -1.07,
-  "t3": -3.3,
-  "t5": -3.06,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
   "sembol": "MMCAS",
   "tarih": "2026-08-17",
   "yon": "AL",
@@ -21994,6 +21939,61 @@
   "tarih": "2026-11-27",
   "yon": "SAT",
   "fiyat": 105.0,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "donus",
+  "sembol": "BRSAN",
+  "tarih": "2026-12-01",
+  "yon": "AL",
+  "fiyat": 668.5,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "donus",
+  "sembol": "GRSEL",
+  "tarih": "2026-12-01",
+  "yon": "SAT",
+  "fiyat": 236.5,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "donus",
+  "sembol": "VAKBN",
+  "tarih": "2026-12-01",
+  "yon": "SAT",
+  "fiyat": 30.3,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "donus",
+  "sembol": "YKBNK",
+  "tarih": "2026-12-01",
+  "yon": "SAT",
+  "fiyat": 32.92,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "donus",
+  "sembol": "KATMR",
+  "tarih": "2026-12-01",
+  "yon": "AL",
+  "fiyat": 1.23,
   "t1": null,
   "t3": null,
   "t5": null,

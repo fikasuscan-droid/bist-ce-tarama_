@@ -1,7 +1,7 @@
 {
- "guncelleme": "2026-11-27 23:38",
+ "guncelleme": "2026-12-01 05:59",
  "toplam_sinyal": 2000,
- "olculen": 1781,
+ "olculen": 1776,
  "sistemler": {
   "doji_gunluk": {
    "ad": "Doji Gunluk",
@@ -83,21 +83,21 @@
   },
   "donus": {
    "ad": "Donus Avcisi",
-   "adet": 798,
+   "adet": 793,
    "t1_ort": -0.44,
-   "t1_basari": 45.9,
-   "t1_adet": 798,
-   "t3_ort": -0.72,
+   "t1_basari": 46.0,
+   "t1_adet": 793,
+   "t3_ort": -0.71,
    "t3_basari": 44.3,
-   "t3_adet": 754,
-   "t5_ort": -1.06,
+   "t3_adet": 749,
+   "t5_ort": -1.05,
    "t5_basari": 43.1,
-   "t5_adet": 573
+   "t5_adet": 568
   }
  },
  "genel": {
-  "t1_ort": 0.28,
-  "t1_basari": 48.7,
+  "t1_ort": 0.29,
+  "t1_basari": 48.8,
   "t3_ort": 0.2,
   "t3_basari": 46.3,
   "t5_ort": -0.92,
@@ -896,13 +896,13 @@
   },
   "DOKTA": {
    "sembol": "DOKTA",
-   "adet": 4,
-   "t1_ort": -0.88,
-   "t1_basari": 50.0,
-   "t3_ort": -0.25,
-   "t3_basari": 25.0,
-   "t5_ort": -1.52,
-   "t5_basari": 25.0
+   "adet": 3,
+   "t1_ort": -1.68,
+   "t1_basari": 33.3,
+   "t3_ort": -3.15,
+   "t3_basari": 0.0,
+   "t5_ort": -4.03,
+   "t5_basari": 0.0
   },
   "DURDO": {
    "sembol": "DURDO",
@@ -996,12 +996,12 @@
   },
   "EMKEL": {
    "sembol": "EMKEL",
-   "adet": 7,
-   "t1_ort": -1.62,
-   "t1_basari": 28.6,
-   "t3_ort": -9.34,
+   "adet": 6,
+   "t1_ort": -1.45,
+   "t1_basari": 33.3,
+   "t3_ort": -8.81,
    "t3_basari": 0.0,
-   "t5_ort": -11.43,
+   "t5_ort": -11.16,
    "t5_basari": 0.0
   },
   "EMNIS": {
@@ -1126,13 +1126,13 @@
   },
   "EUHOL": {
    "sembol": "EUHOL",
-   "adet": 11,
-   "t1_ort": 4.09,
-   "t1_basari": 63.6,
-   "t3_ort": 5.46,
-   "t3_basari": 62.5,
-   "t5_ort": 2.09,
-   "t5_basari": 75.0
+   "adet": 10,
+   "t1_ort": 4.49,
+   "t1_basari": 70.0,
+   "t3_ort": 5.8,
+   "t3_basari": 57.1,
+   "t5_ort": 1.53,
+   "t5_basari": 66.7
   },
   "EUKYO": {
    "sembol": "EUKYO",
@@ -1476,12 +1476,12 @@
   },
   "HRKET": {
    "sembol": "HRKET",
-   "adet": 6,
-   "t1_ort": -0.06,
-   "t1_basari": 50.0,
-   "t3_ort": 2.79,
-   "t3_basari": 66.7,
-   "t5_ort": -3.87,
+   "adet": 5,
+   "t1_ort": 0.62,
+   "t1_basari": 60.0,
+   "t3_ort": 4.35,
+   "t3_basari": 80.0,
+   "t5_ort": -1.88,
    "t5_basari": 0.0
   },
   "HTTBT": {
@@ -1676,13 +1676,13 @@
   },
   "ISFIN": {
    "sembol": "ISFIN",
-   "adet": 4,
-   "t1_ort": -0.85,
-   "t1_basari": 25.0,
-   "t3_ort": -0.57,
-   "t3_basari": 33.3,
-   "t5_ort": 1.58,
-   "t5_basari": 66.7
+   "adet": 3,
+   "t1_ort": -0.77,
+   "t1_basari": 33.3,
+   "t3_ort": 0.8,
+   "t3_basari": 50.0,
+   "t5_ort": 3.89,
+   "t5_basari": 100.0
   },
   "ISGSY": {
    "sembol": "ISGSY",
