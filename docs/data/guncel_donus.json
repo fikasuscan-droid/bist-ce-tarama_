@@ -1,40 +1,89 @@
 {
  "sistem": "donus",
- "zaman": "2026-12-01 05:55",
+ "zaman": "2026-12-02 13:10",
  "sinyaller": [
   {
-   "sembol": "BRSAN",
-   "fiyat": 668.5,
+   "sembol": "ALFAS",
+   "fiyat": 22.82,
    "yon": "AL",
-   "tur": "DIP DONUS (6/6)",
-   "detay": "Mum + Diverjans + CiftDip + CE"
+   "tur": "DIP DONUS (5/6)",
+   "detay": "Diverjans + CiftDip + CE"
   },
   {
-   "sembol": "GRSEL",
-   "fiyat": 236.5,
+   "sembol": "ALTNY",
+   "fiyat": 10.54,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "CiftDip + CE + Hacim"
+  },
+  {
+   "sembol": "BRSAN",
+   "fiyat": 689.5,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "Diverjans + CiftDip"
+  },
+  {
+   "sembol": "EREGL",
+   "fiyat": 30.56,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "Diverjans + CiftDip"
+  },
+  {
+   "sembol": "BFREN",
+   "fiyat": 96.6,
    "yon": "SAT",
    "tur": "TEPE DONUS (4/6)",
    "detay": "Diverjans + CiftTepe"
   },
   {
-   "sembol": "VAKBN",
-   "fiyat": 30.3,
+   "sembol": "YUNSA",
+   "fiyat": 6.28,
    "yon": "SAT",
-   "tur": "TEPE DONUS (3/6)",
-   "detay": "CiftTepe + Hacim"
+   "tur": "TEPE DONUS (4/6)",
+   "detay": "Diverjans + CiftTepe"
   },
   {
-   "sembol": "YKBNK",
-   "fiyat": 32.92,
-   "yon": "SAT",
-   "tur": "TEPE DONUS (3/6)",
+   "sembol": "SASA",
+   "fiyat": 1.45,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
    "detay": "Diverjans + Hacim"
   },
   {
-   "sembol": "KATMR",
-   "fiyat": 1.23,
+   "sembol": "ATATP",
+   "fiyat": 179.1,
    "yon": "AL",
    "tur": "DIP DONUS (3/6)",
+   "detay": "Mum + Diverjans"
+  },
+  {
+   "sembol": "KGYO",
+   "fiyat": 6.51,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "Diverjans + Hacim"
+  },
+  {
+   "sembol": "NIBAS",
+   "fiyat": 2.19,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "CiftDip + Hacim"
+  },
+  {
+   "sembol": "PARSN",
+   "fiyat": 47.02,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "Mum + Diverjans"
+  },
+  {
+   "sembol": "PKENT",
+   "fiyat": 124.7,
+   "yon": "SAT",
+   "tur": "TEPE DONUS (3/6)",
    "detay": "Diverjans + Hacim"
   }
  ]
