@@ -1,5 +1,17 @@
 {
  "sistem": "doji_gunluk",
- "zaman": "2026-12-01 05:43",
- "sinyaller": []
+ "zaman": "2026-12-02 13:04",
+ "sinyaller": [
+  {
+   "sembol": "SUNTK",
+   "fiyat": 13.98,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Doji | CE: ASAGI | Hacim: 0.3x",
+   "sl": 13.4,
+   "tp1": 15.63,
+   "tp2": 16.74,
+   "tp3": 18.39
+  }
+ ]
 }

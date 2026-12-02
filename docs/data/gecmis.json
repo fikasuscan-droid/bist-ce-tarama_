@@ -1,15 +1,5 @@
 [
  {
-  "sembol": "MAVI",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
   "sembol": "MEGAP",
   "fiyat": NaN,
   "yon": "AL",
@@ -4998,5 +4988,19 @@
   "sistem": "aksam_al",
   "tarih": "2026-12-02",
   "zaman": "2026-12-02 12:33"
+ },
+ {
+  "sembol": "SUNTK",
+  "fiyat": 13.98,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Doji | CE: ASAGI | Hacim: 0.3x",
+  "sl": 13.4,
+  "tp1": 15.63,
+  "tp2": 16.74,
+  "tp3": 18.39,
+  "sistem": "doji_gunluk",
+  "tarih": "2026-12-02",
+  "zaman": "2026-12-02 13:04"
  }
 ]
