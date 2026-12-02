@@ -1,5 +1,13 @@
 {
  "sistem": "aksam_al",
- "zaman": "2026-12-01 04:50",
- "sinyaller": []
+ "zaman": "2026-12-02 12:33",
+ "sinyaller": [
+  {
+   "sembol": "ALTNY",
+   "fiyat": 10.61,
+   "yon": "AL",
+   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+   "detay": "Degisim: %3.61 | Hacim: 2.6x"
+  }
+ ]
 }

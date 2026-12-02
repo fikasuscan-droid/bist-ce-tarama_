@@ -1,15 +1,5 @@
 [
  {
-  "sembol": "KRTEK",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.9x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
   "sembol": "MAVI",
   "fiyat": NaN,
   "yon": "AL",
@@ -4998,5 +4988,15 @@
   "sistem": "donus",
   "tarih": "2026-12-01",
   "zaman": "2026-12-01 05:55"
+ },
+ {
+  "sembol": "ALTNY",
+  "fiyat": 10.61,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %3.61 | Hacim: 2.6x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-02",
+  "zaman": "2026-12-02 12:33"
  }
 ]
