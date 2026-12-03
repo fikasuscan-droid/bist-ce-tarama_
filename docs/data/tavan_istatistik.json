@@ -1,15 +1,15 @@
 {
- "toplam_kayit": 492,
+ "toplam_kayit": 491,
  "genel": {
   "t1_ort": NaN,
-  "t1_basari": 0.0,
+  "t1_basari": 0.2,
   "t3_ort": NaN,
   "t3_basari": 0.0,
   "t5_ort": null,
   "t5_basari": null
  },
  "kalite_2": {
-  "adet": 4,
+  "adet": 5,
   "t1_ort": NaN,
   "t1_basari": 0.0,
   "t3_ort": null,
@@ -18,7 +18,7 @@
   "t5_basari": null
  },
  "kalite_1": {
-  "adet": 46,
+  "adet": 49,
   "t1_ort": NaN,
   "t1_basari": 0.0,
   "t3_ort": null,
@@ -27,9 +27,9 @@
   "t5_basari": null
  },
  "kalite_0": {
-  "adet": 442,
+  "adet": 437,
   "t1_ort": NaN,
-  "t1_basari": 0.0,
+  "t1_basari": 0.2,
   "t3_ort": NaN,
   "t3_basari": 0.0,
   "t5_ort": null,
