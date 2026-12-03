@@ -1,15 +1,5 @@
 [
  {
-  "sembol": "FENER",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.8x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
   "sembol": "FONET",
   "fiyat": NaN,
   "yon": "AL",
@@ -5002,5 +4992,19 @@
   "sistem": "donus",
   "tarih": "2026-12-02",
   "zaman": "2026-12-02 13:10"
+ },
+ {
+  "sembol": "ALARK",
+  "fiyat": 107.8,
+  "yon": "SAT",
+  "tur": "DONUS SAT ONAYLANDI",
+  "detay": "Mezartas Doji | CE: YUKARI | Hacim: 0.7x",
+  "sl": 111.5,
+  "tp1": 102.04,
+  "tp2": 98.19,
+  "tp3": 92.43,
+  "sistem": "doji_gunluk",
+  "tarih": "2026-12-03",
+  "zaman": "2026-12-03 17:14"
  }
 ]
