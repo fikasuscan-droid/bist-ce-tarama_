@@ -1,5 +1,28 @@
 {
  "sistem": "doji_haftalik",
- "zaman": "2026-11-27 23:25",
- "sinyaller": []
+ "zaman": "2026-12-04 22:28",
+ "sinyaller": [
+  {
+   "sembol": "TATGD",
+   "fiyat": 13.99,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 0.8x",
+   "sl": 13.14,
+   "tp1": 16.18,
+   "tp2": 17.65,
+   "tp3": 19.84
+  },
+  {
+   "sembol": "YYLGD",
+   "fiyat": 5.93,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Doji | CE: ASAGI | Hacim: 0.8x",
+   "sl": 5.56,
+   "tp1": 7.33,
+   "tp2": 8.27,
+   "tp3": 9.67
+  }
+ ]
 }

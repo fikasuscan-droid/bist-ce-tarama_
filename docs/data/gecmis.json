@@ -1,25 +1,5 @@
 [
  {
-  "sembol": "KAYSE",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
-  "sembol": "KMPUR",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-11-27",
-  "zaman": "2026-11-27 23:31"
- },
- {
   "sembol": "KORDS",
   "fiyat": NaN,
   "yon": "AL",
@@ -5006,5 +4986,33 @@
   "sistem": "haftalik_ce",
   "tarih": "2026-12-04",
   "zaman": "2026-12-04 22:16"
+ },
+ {
+  "sembol": "TATGD",
+  "fiyat": 13.99,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 0.8x",
+  "sl": 13.14,
+  "tp1": 16.18,
+  "tp2": 17.65,
+  "tp3": 19.84,
+  "sistem": "doji_haftalik",
+  "tarih": "2026-12-04",
+  "zaman": "2026-12-04 22:28"
+ },
+ {
+  "sembol": "YYLGD",
+  "fiyat": 5.93,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Doji | CE: ASAGI | Hacim: 0.8x",
+  "sl": 5.56,
+  "tp1": 7.33,
+  "tp2": 8.27,
+  "tp3": 9.67,
+  "sistem": "doji_haftalik",
+  "tarih": "2026-12-04",
+  "zaman": "2026-12-04 22:28"
  }
 ]
