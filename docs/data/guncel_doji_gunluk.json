@@ -1,17 +1,5 @@
 {
  "sistem": "doji_gunluk",
- "zaman": "2026-12-03 17:14",
- "sinyaller": [
-  {
-   "sembol": "ALARK",
-   "fiyat": 107.8,
-   "yon": "SAT",
-   "tur": "DONUS SAT ONAYLANDI",
-   "detay": "Mezartas Doji | CE: YUKARI | Hacim: 0.7x",
-   "sl": 111.5,
-   "tp1": 102.04,
-   "tp2": 98.19,
-   "tp3": 92.43
-  }
- ]
+ "zaman": "2026-12-04 22:27",
+ "sinyaller": []
 }
