@@ -1,7 +1,7 @@
 {
- "guncelleme": "2026-12-03 17:25",
+ "guncelleme": "2026-12-04 22:40",
  "toplam_sinyal": 2000,
- "olculen": 1764,
+ "olculen": 1742,
  "sistemler": {
   "doji_gunluk": {
    "ad": "Doji Gunluk",
@@ -44,16 +44,16 @@
   },
   "aksam_al": {
    "ad": "Aksam Al",
-   "adet": 112,
-   "t1_ort": -0.76,
-   "t1_basari": 39.3,
-   "t1_adet": 112,
-   "t3_ort": -2.24,
-   "t3_basari": 35.6,
-   "t3_adet": 104,
-   "t5_ort": -2.96,
-   "t5_basari": 37.0,
-   "t5_adet": 81
+   "adet": 109,
+   "t1_ort": -0.71,
+   "t1_basari": 39.4,
+   "t1_adet": 109,
+   "t3_ort": -2.32,
+   "t3_basari": 34.7,
+   "t3_adet": 101,
+   "t5_ort": -3.07,
+   "t5_basari": 35.9,
+   "t5_adet": 78
   },
   "haftalik_ce": {
    "ad": "Haftalik CE",
@@ -83,24 +83,24 @@
   },
   "donus": {
    "ad": "Donus Avcisi",
-   "adet": 785,
-   "t1_ort": -0.44,
-   "t1_basari": 45.7,
-   "t1_adet": 785,
-   "t3_ort": -0.71,
-   "t3_basari": 43.6,
-   "t3_adet": 724,
-   "t5_ort": -1.02,
+   "adet": 766,
+   "t1_ort": -0.35,
+   "t1_basari": 45.6,
+   "t1_adet": 766,
+   "t3_ort": -0.61,
+   "t3_basari": 43.5,
+   "t3_adet": 705,
+   "t5_ort": -0.91,
    "t5_basari": 42.3,
-   "t5_adet": 537
+   "t5_adet": 518
   }
  },
  "genel": {
-  "t1_ort": 0.26,
-  "t1_basari": 48.4,
-  "t3_ort": 0.18,
+  "t1_ort": 0.31,
+  "t1_basari": 48.3,
+  "t3_ort": 0.23,
   "t3_basari": 45.9,
-  "t5_ort": -0.95,
+  "t5_ort": -0.9,
   "t5_basari": 41.5
  },
  "hisseler": {
@@ -116,13 +116,13 @@
   },
   "ADEL": {
    "sembol": "ADEL",
-   "adet": 5,
-   "t1_ort": 0.43,
-   "t1_basari": 20.0,
-   "t3_ort": -0.65,
-   "t3_basari": 60.0,
-   "t5_ort": -1.94,
-   "t5_basari": 25.0
+   "adet": 4,
+   "t1_ort": 0.74,
+   "t1_basari": 25.0,
+   "t3_ort": -1.28,
+   "t3_basari": 50.0,
+   "t5_ort": -7.38,
+   "t5_basari": 0.0
   },
   "AEFES": {
    "sembol": "AEFES",
@@ -196,12 +196,12 @@
   },
   "AKSGY": {
    "sembol": "AKSGY",
-   "adet": 7,
-   "t1_ort": -0.87,
-   "t1_basari": 14.3,
-   "t3_ort": -1.05,
-   "t3_basari": 14.3,
-   "t5_ort": -2.16,
+   "adet": 6,
+   "t1_ort": -0.86,
+   "t1_basari": 16.7,
+   "t3_ort": -1.19,
+   "t3_basari": 16.7,
+   "t5_ort": -1.94,
    "t5_basari": 0.0
   },
   "ALARK": {
@@ -396,13 +396,13 @@
   },
   "BAGFS": {
    "sembol": "BAGFS",
-   "adet": 13,
-   "t1_ort": -0.63,
-   "t1_basari": 38.5,
-   "t3_ort": 1.95,
-   "t3_basari": 60.0,
-   "t5_ort": 2.14,
-   "t5_basari": 66.7
+   "adet": 12,
+   "t1_ort": -0.91,
+   "t1_basari": 33.3,
+   "t3_ort": 1.88,
+   "t3_basari": 55.6,
+   "t5_ort": 1.77,
+   "t5_basari": 62.5
   },
   "BANVT": {
    "sembol": "BANVT",
@@ -446,12 +446,12 @@
   },
   "BIENY": {
    "sembol": "BIENY",
-   "adet": 7,
-   "t1_ort": -3.22,
-   "t1_basari": 42.9,
-   "t3_ort": 1.2,
-   "t3_basari": 75.0,
-   "t5_ort": 3.03,
+   "adet": 6,
+   "t1_ort": -2.88,
+   "t1_basari": 50.0,
+   "t3_ort": 1.41,
+   "t3_basari": 66.7,
+   "t5_ort": 4.5,
    "t5_basari": 100.0
   },
   "BIMAS": {
@@ -756,12 +756,12 @@
   },
   "DERHL": {
    "sembol": "DERHL",
-   "adet": 9,
-   "t1_ort": -2.49,
-   "t1_basari": 33.3,
-   "t3_ort": -6.99,
-   "t3_basari": 11.1,
-   "t5_ort": -12.53,
+   "adet": 8,
+   "t1_ort": -2.37,
+   "t1_basari": 37.5,
+   "t3_ort": -7.49,
+   "t3_basari": 12.5,
+   "t5_ort": -14.26,
    "t5_basari": 0.0
   },
   "DERIM": {
@@ -856,13 +856,13 @@
   },
   "DOCO": {
    "sembol": "DOCO",
-   "adet": 4,
-   "t1_ort": 1.32,
+   "adet": 3,
+   "t1_ort": 1.65,
    "t1_basari": 100.0,
-   "t3_ort": 0.83,
-   "t3_basari": 50.0,
-   "t5_ort": 1.89,
-   "t5_basari": 75.0
+   "t3_ort": 1.27,
+   "t3_basari": 66.7,
+   "t5_ort": 1.92,
+   "t5_basari": 66.7
   },
   "DOGUB": {
    "sembol": "DOGUB",
@@ -926,13 +926,13 @@
   },
   "EBEBK": {
    "sembol": "EBEBK",
-   "adet": 5,
-   "t1_ort": -1.47,
+   "adet": 4,
+   "t1_ort": -1.67,
    "t1_basari": 0.0,
-   "t3_ort": 0.93,
-   "t3_basari": 60.0,
-   "t5_ort": -0.81,
-   "t5_basari": 33.3
+   "t3_ort": 1.69,
+   "t3_basari": 75.0,
+   "t5_ort": 1.35,
+   "t5_basari": 50.0
   },
   "ECILC": {
    "sembol": "ECILC",
@@ -1026,13 +1026,13 @@
   },
   "ENKAI": {
    "sembol": "ENKAI",
-   "adet": 6,
-   "t1_ort": 0.88,
-   "t1_basari": 66.7,
-   "t3_ort": 1.62,
-   "t3_basari": 66.7,
-   "t5_ort": 1.28,
-   "t5_basari": 66.7
+   "adet": 5,
+   "t1_ort": 0.53,
+   "t1_basari": 60.0,
+   "t3_ort": 1.39,
+   "t3_basari": 60.0,
+   "t5_ort": 0.1,
+   "t5_basari": 50.0
   },
   "ERBOS": {
    "sembol": "ERBOS",
@@ -1156,13 +1156,13 @@
   },
   "FENER": {
    "sembol": "FENER",
-   "adet": 8,
-   "t1_ort": -0.16,
-   "t1_basari": 37.5,
-   "t3_ort": 0.4,
-   "t3_basari": 50.0,
-   "t5_ort": 1.68,
-   "t5_basari": 50.0
+   "adet": 7,
+   "t1_ort": 0.09,
+   "t1_basari": 42.9,
+   "t3_ort": 0.29,
+   "t3_basari": 40.0,
+   "t5_ort": 2.08,
+   "t5_basari": 60.0
   },
   "FLAP": {
    "sembol": "FLAP",
@@ -1326,12 +1326,12 @@
   },
   "GOODY": {
    "sembol": "GOODY",
-   "adet": 3,
-   "t1_ort": -2.55,
-   "t1_basari": 33.3,
-   "t3_ort": -4.65,
+   "adet": 2,
+   "t1_ort": -0.94,
+   "t1_basari": 50.0,
+   "t3_ort": -1.7,
    "t3_basari": 0.0,
-   "t5_ort": -4.23,
+   "t5_ort": -0.56,
    "t5_basari": 0.0
   },
   "GOZDE": {
@@ -1746,13 +1746,13 @@
   },
   "JANTS": {
    "sembol": "JANTS",
-   "adet": 8,
-   "t1_ort": 2.04,
-   "t1_basari": 75.0,
-   "t3_ort": 2.09,
-   "t3_basari": 75.0,
-   "t5_ort": 1.68,
-   "t5_basari": 60.0
+   "adet": 7,
+   "t1_ort": 2.31,
+   "t1_basari": 71.4,
+   "t3_ort": 1.56,
+   "t3_basari": 71.4,
+   "t5_ort": 0.97,
+   "t5_basari": 50.0
   },
   "KAPLM": {
    "sembol": "KAPLM",
@@ -1866,13 +1866,13 @@
   },
   "KLKIM": {
    "sembol": "KLKIM",
-   "adet": 4,
-   "t1_ort": 0.64,
-   "t1_basari": 75.0,
-   "t3_ort": 0.46,
-   "t3_basari": 50.0,
-   "t5_ort": -2.42,
-   "t5_basari": 50.0
+   "adet": 3,
+   "t1_ort": -0.36,
+   "t1_basari": 66.7,
+   "t3_ort": -1.84,
+   "t3_basari": 33.3,
+   "t5_ort": -10.64,
+   "t5_basari": 0.0
   },
   "KLMSN": {
    "sembol": "KLMSN",
@@ -1916,12 +1916,12 @@
   },
   "KNFRT": {
    "sembol": "KNFRT",
-   "adet": 6,
-   "t1_ort": -1.4,
-   "t1_basari": 33.3,
-   "t3_ort": -6.29,
-   "t3_basari": 16.7,
-   "t5_ort": -8.43,
+   "adet": 5,
+   "t1_ort": -2.14,
+   "t1_basari": 20.0,
+   "t3_ort": -7.75,
+   "t3_basari": 0.0,
+   "t5_ort": -9.25,
    "t5_basari": 0.0
   },
   "KONTR": {
@@ -1966,13 +1966,13 @@
   },
   "KRDMB": {
    "sembol": "KRDMB",
-   "adet": 8,
-   "t1_ort": 1.06,
-   "t1_basari": 62.5,
-   "t3_ort": -2.46,
-   "t3_basari": 37.5,
-   "t5_ort": -1.76,
-   "t5_basari": 50.0
+   "adet": 7,
+   "t1_ort": 0.85,
+   "t1_basari": 57.1,
+   "t3_ort": -2.48,
+   "t3_basari": 42.9,
+   "t5_ort": -1.67,
+   "t5_basari": 60.0
   },
   "KRDMD": {
    "sembol": "KRDMD",
@@ -2174,16 +2174,6 @@
    "t5_ort": 19.97,
    "t5_basari": 100.0
   },
-  "MGROS": {
-   "sembol": "MGROS",
-   "adet": 1,
-   "t1_ort": 0.88,
-   "t1_basari": 100.0,
-   "t3_ort": 0.88,
-   "t3_basari": 100.0,
-   "t5_ort": -2.2,
-   "t5_basari": 0.0
-  },
   "MIATK": {
    "sembol": "MIATK",
    "adet": 12,
@@ -2286,12 +2276,12 @@
   },
   "OBAMS": {
    "sembol": "OBAMS",
-   "adet": 3,
-   "t1_ort": -2.5,
+   "adet": 2,
+   "t1_ort": -1.64,
    "t1_basari": 0.0,
-   "t3_ort": -1.38,
-   "t3_basari": 33.3,
-   "t5_ort": 3.03,
+   "t3_ort": 0.51,
+   "t3_basari": 50.0,
+   "t5_ort": 3.85,
    "t5_basari": 100.0
   },
   "OBASE": {
@@ -2336,13 +2326,13 @@
   },
   "ORGE": {
    "sembol": "ORGE",
-   "adet": 3,
-   "t1_ort": -26.88,
-   "t1_basari": 33.3,
-   "t3_ort": -25.01,
-   "t3_basari": 66.7,
-   "t5_ort": -37.91,
-   "t5_basari": 50.0
+   "adet": 2,
+   "t1_ort": -0.33,
+   "t1_basari": 50.0,
+   "t3_ort": 2.58,
+   "t3_basari": 100.0,
+   "t5_ort": 3.48,
+   "t5_basari": 100.0
   },
   "ORMA": {
    "sembol": "ORMA",
@@ -2736,13 +2726,13 @@
   },
   "SEKUR": {
    "sembol": "SEKUR",
-   "adet": 8,
-   "t1_ort": 3.05,
-   "t1_basari": 75.0,
-   "t3_ort": 6.58,
-   "t3_basari": 57.1,
-   "t5_ort": 7.14,
-   "t5_basari": 42.9
+   "adet": 7,
+   "t1_ort": 3.35,
+   "t1_basari": 71.4,
+   "t3_ort": 7.83,
+   "t3_basari": 66.7,
+   "t5_ort": 8.39,
+   "t5_basari": 50.0
   },
   "SELEC": {
    "sembol": "SELEC",
@@ -2836,23 +2826,23 @@
   },
   "SOKM": {
    "sembol": "SOKM",
-   "adet": 8,
-   "t1_ort": 0.4,
-   "t1_basari": 62.5,
-   "t3_ort": 2.68,
-   "t3_basari": 85.7,
-   "t5_ort": 1.23,
-   "t5_basari": 50.0
+   "adet": 7,
+   "t1_ort": -0.3,
+   "t1_basari": 57.1,
+   "t3_ort": 1.78,
+   "t3_basari": 83.3,
+   "t5_ort": -3.96,
+   "t5_basari": 0.0
   },
   "SONME": {
    "sembol": "SONME",
-   "adet": 3,
-   "t1_ort": -0.26,
-   "t1_basari": 66.7,
-   "t3_ort": -2.07,
-   "t3_basari": 33.3,
-   "t5_ort": -3.55,
-   "t5_basari": 33.3
+   "adet": 2,
+   "t1_ort": -0.78,
+   "t1_basari": 50.0,
+   "t3_ort": -0.81,
+   "t3_basari": 50.0,
+   "t5_ort": -2.08,
+   "t5_basari": 50.0
   },
   "SUNTK": {
    "sembol": "SUNTK",
@@ -3056,12 +3046,12 @@
   },
   "ULKER": {
    "sembol": "ULKER",
-   "adet": 4,
-   "t1_ort": -2.61,
-   "t1_basari": 25.0,
-   "t3_ort": -4.6,
+   "adet": 3,
+   "t1_ort": -1.6,
+   "t1_basari": 33.3,
+   "t3_ort": -3.89,
    "t3_basari": 0.0,
-   "t5_ort": -4.06,
+   "t5_ort": -3.33,
    "t5_basari": 0.0
   },
   "ULUUN": {
@@ -3116,13 +3106,13 @@
   },
   "VAKKO": {
    "sembol": "VAKKO",
-   "adet": 8,
-   "t1_ort": -0.89,
-   "t1_basari": 25.0,
-   "t3_ort": -1.01,
-   "t3_basari": 50.0,
-   "t5_ort": 0.33,
-   "t5_basari": 60.0
+   "adet": 7,
+   "t1_ort": -1.0,
+   "t1_basari": 28.6,
+   "t3_ort": -1.65,
+   "t3_basari": 40.0,
+   "t5_ort": -0.17,
+   "t5_basari": 50.0
   },
   "VANGD": {
    "sembol": "VANGD",
