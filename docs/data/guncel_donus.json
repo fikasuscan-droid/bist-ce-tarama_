@@ -1,94 +1,150 @@
 {
  "sistem": "donus",
- "zaman": "2026-12-04 22:39",
+ "zaman": "2026-12-08 04:30",
  "sinyaller": [
   {
-   "sembol": "KFEIN",
-   "fiyat": 4.77,
-   "yon": "AL",
-   "tur": "DIP DONUS (5/6)",
-   "detay": "Diverjans + CiftDip + Hacim"
-  },
-  {
-   "sembol": "YUNSA",
-   "fiyat": 5.89,
-   "yon": "SAT",
-   "tur": "TEPE DONUS (5/6)",
-   "detay": "Diverjans + CiftTepe + CE"
-  },
-  {
    "sembol": "ALFAS",
-   "fiyat": 21.96,
+   "fiyat": 21.72,
    "yon": "AL",
    "tur": "DIP DONUS (4/6)",
    "detay": "Diverjans + CiftDip"
   },
   {
    "sembol": "BRSAN",
-   "fiyat": 667.5,
+   "fiyat": 667.0,
    "yon": "AL",
    "tur": "DIP DONUS (4/6)",
    "detay": "Diverjans + CiftDip"
   },
   {
    "sembol": "EREGL",
-   "fiyat": 30.16,
+   "fiyat": 30.24,
    "yon": "AL",
    "tur": "DIP DONUS (4/6)",
    "detay": "Diverjans + CiftDip"
   },
   {
    "sembol": "BFREN",
-   "fiyat": 93.25,
+   "fiyat": 92.55,
+   "yon": "SAT",
+   "tur": "TEPE DONUS (4/6)",
+   "detay": "Diverjans + CiftTepe"
+  },
+  {
+   "sembol": "DEVA",
+   "fiyat": 66.7,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "Diverjans + CiftDip"
+  },
+  {
+   "sembol": "KFEIN",
+   "fiyat": 4.58,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "Diverjans + CiftDip"
+  },
+  {
+   "sembol": "KSTUR",
+   "fiyat": 1340.0,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "Diverjans + CiftDip"
+  },
+  {
+   "sembol": "TMSN",
+   "fiyat": 46.98,
+   "yon": "AL",
+   "tur": "DIP DONUS (4/6)",
+   "detay": "CiftDip + CE + Hacim"
+  },
+  {
+   "sembol": "YUNSA",
+   "fiyat": 5.97,
    "yon": "SAT",
    "tur": "TEPE DONUS (4/6)",
    "detay": "Diverjans + CiftTepe"
   },
   {
    "sembol": "ALTNY",
-   "fiyat": 10.32,
+   "fiyat": 10.63,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "Mum + CiftDip"
+  },
+  {
+   "sembol": "EUPWR",
+   "fiyat": 32.5,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "Mum + Diverjans"
+  },
+  {
+   "sembol": "OYAKC",
+   "fiyat": 17.34,
    "yon": "AL",
    "tur": "DIP DONUS (3/6)",
    "detay": "CiftDip + Hacim"
   },
   {
-   "sembol": "YKBNK",
-   "fiyat": 32.72,
-   "yon": "SAT",
-   "tur": "TEPE DONUS (3/6)",
+   "sembol": "BOSSA",
+   "fiyat": 4.78,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "Mum + CiftDip"
+  },
+  {
+   "sembol": "CMBTN",
+   "fiyat": 918.0,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "CiftDip + Hacim"
+  },
+  {
+   "sembol": "DYOBY",
+   "fiyat": 7.57,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
+   "detay": "CiftDip + Hacim"
+  },
+  {
+   "sembol": "GRTHO",
+   "fiyat": 62.0,
+   "yon": "AL",
+   "tur": "DIP DONUS (3/6)",
    "detay": "Mum + Diverjans"
   },
   {
    "sembol": "KGYO",
-   "fiyat": 6.53,
+   "fiyat": 6.38,
    "yon": "AL",
    "tur": "DIP DONUS (3/6)",
    "detay": "Diverjans + Hacim"
   },
   {
-   "sembol": "LIDER",
-   "fiyat": 5.42,
+   "sembol": "MAVI",
+   "fiyat": 30.58,
    "yon": "SAT",
    "tur": "TEPE DONUS (3/6)",
-   "detay": "Mum + Diverjans"
+   "detay": "CiftTepe + Hacim"
   },
   {
    "sembol": "METRO",
-   "fiyat": 8.54,
+   "fiyat": 8.7,
    "yon": "SAT",
    "tur": "TEPE DONUS (3/6)",
    "detay": "Diverjans + Hacim"
   },
   {
-   "sembol": "NUHCM",
-   "fiyat": 172.4,
-   "yon": "AL",
-   "tur": "DIP DONUS (3/6)",
-   "detay": "Mum + Diverjans"
+   "sembol": "PKENT",
+   "fiyat": 109.6,
+   "yon": "SAT",
+   "tur": "TEPE DONUS (3/6)",
+   "detay": "Diverjans + CE"
   },
   {
-   "sembol": "TMSN",
-   "fiyat": 45.0,
+   "sembol": "POLHO",
+   "fiyat": 15.96,
    "yon": "AL",
    "tur": "DIP DONUS (3/6)",
    "detay": "CiftDip + Hacim"
