@@ -1,5 +1,13 @@
 {
  "sistem": "ce_puanli",
- "zaman": "2026-12-08 03:49",
- "sinyaller": []
+ "zaman": "2026-12-09 00:59",
+ "sinyaller": [
+  {
+   "sembol": "THYAO",
+   "fiyat": NaN,
+   "yon": "SAT",
+   "tur": "ZAYIF SHORT 1/5 puan",
+   "detay": ""
+  }
+ ]
 }

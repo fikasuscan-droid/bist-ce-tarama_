@@ -1,15 +1,5 @@
 [
  {
-  "sembol": "ISYAT",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-04",
-  "zaman": "2026-12-04 22:34"
- },
- {
   "sembol": "KATMR",
   "fiyat": NaN,
   "yon": "AL",
@@ -4998,5 +4988,15 @@
   "sistem": "donus",
   "tarih": "2026-12-08",
   "zaman": "2026-12-08 04:30"
+ },
+ {
+  "sembol": "THYAO",
+  "fiyat": NaN,
+  "yon": "SAT",
+  "tur": "ZAYIF SHORT 1/5 puan",
+  "detay": "",
+  "sistem": "ce_puanli",
+  "tarih": "2026-12-09",
+  "zaman": "2026-12-09 00:59"
  }
 ]
