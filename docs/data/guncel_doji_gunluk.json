@@ -1,5 +1,39 @@
 {
  "sistem": "doji_gunluk",
- "zaman": "2026-12-10 05:39",
- "sinyaller": []
+ "zaman": "2026-12-11 07:35",
+ "sinyaller": [
+  {
+   "sembol": "PGSUS",
+   "fiyat": 150.7,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Mezartas Doji | CE: ASAGI | Hacim: 0.2x",
+   "sl": 145.2,
+   "tp1": 157.73,
+   "tp2": 162.41,
+   "tp3": 169.44
+  },
+  {
+   "sembol": "AEFES",
+   "fiyat": 15.28,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Doji | CE: ASAGI | Hacim: 0.1x",
+   "sl": 14.68,
+   "tp1": 16.07,
+   "tp2": 16.6,
+   "tp3": 17.39
+  },
+  {
+   "sembol": "THYAO",
+   "fiyat": 319.0,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Doji | CE: ASAGI | Hacim: 0.1x",
+   "sl": 307.0,
+   "tp1": 331.78,
+   "tp2": 340.29,
+   "tp3": 353.07
+  }
+ ]
 }

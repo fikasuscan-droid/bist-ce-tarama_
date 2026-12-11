@@ -1,35 +1,5 @@
 [
  {
-  "sembol": "GLRYH",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.8x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "GSRAY",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.8x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "HDFGS",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.8x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
   "sembol": "IZMDC",
   "fiyat": NaN,
   "yon": "AL",
@@ -4998,5 +4968,47 @@
   "sistem": "donus",
   "tarih": "2026-12-10",
   "zaman": "2026-12-10 05:50"
+ },
+ {
+  "sembol": "PGSUS",
+  "fiyat": 150.7,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Mezartas Doji | CE: ASAGI | Hacim: 0.2x",
+  "sl": 145.2,
+  "tp1": 157.73,
+  "tp2": 162.41,
+  "tp3": 169.44,
+  "sistem": "doji_gunluk",
+  "tarih": "2026-12-11",
+  "zaman": "2026-12-11 07:35"
+ },
+ {
+  "sembol": "AEFES",
+  "fiyat": 15.28,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Doji | CE: ASAGI | Hacim: 0.1x",
+  "sl": 14.68,
+  "tp1": 16.07,
+  "tp2": 16.6,
+  "tp3": 17.39,
+  "sistem": "doji_gunluk",
+  "tarih": "2026-12-11",
+  "zaman": "2026-12-11 07:35"
+ },
+ {
+  "sembol": "THYAO",
+  "fiyat": 319.0,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Doji | CE: ASAGI | Hacim: 0.1x",
+  "sl": 307.0,
+  "tp1": 331.78,
+  "tp2": 340.29,
+  "tp3": 353.07,
+  "sistem": "doji_gunluk",
+  "tarih": "2026-12-11",
+  "zaman": "2026-12-11 07:35"
  }
 ]
