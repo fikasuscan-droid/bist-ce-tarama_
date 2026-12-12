@@ -1,28 +1,50 @@
 {
  "sistem": "doji_haftalik",
- "zaman": "2026-12-04 22:28",
+ "zaman": "2026-12-12 07:40",
  "sinyaller": [
   {
-   "sembol": "TATGD",
-   "fiyat": 13.99,
+   "sembol": "BANVT",
+   "fiyat": 105.5,
    "yon": "AL",
    "tur": "DONUS AL ONAYLANDI",
-   "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 0.8x",
-   "sl": 13.14,
-   "tp1": 16.18,
-   "tp2": 17.65,
-   "tp3": 19.84
+   "detay": "Mezartas Doji | CE: ASAGI | Hacim: 2.5x",
+   "sl": 98.0,
+   "tp1": 123.38,
+   "tp2": 135.3,
+   "tp3": 153.19
   },
   {
-   "sembol": "YYLGD",
-   "fiyat": 5.93,
+   "sembol": "ASELS",
+   "fiyat": 350.0,
    "yon": "AL",
    "tur": "DONUS AL ONAYLANDI",
-   "detay": "Doji | CE: ASAGI | Hacim: 0.8x",
-   "sl": 5.56,
-   "tp1": 7.33,
-   "tp2": 8.27,
-   "tp3": 9.67
+   "detay": "Doji | CE: ASAGI | Hacim: 1.0x",
+   "sl": 324.75,
+   "tp1": 395.23,
+   "tp2": 425.39,
+   "tp3": 470.63
+  },
+  {
+   "sembol": "BRYAT",
+   "fiyat": 1197.0,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Mezartas Doji | CE: ASAGI | Hacim: 0.9x",
+   "sl": 1114.0,
+   "tp1": 1404.21,
+   "tp2": 1542.36,
+   "tp3": 1749.57
+  },
+  {
+   "sembol": "THYAO",
+   "fiyat": 314.0,
+   "yon": "SAT",
+   "tur": "DONUS SAT ONAYLANDI",
+   "detay": "Mezartas Doji | CE: YUKARI | Hacim: 0.8x",
+   "sl": 327.0,
+   "tp1": 278.72,
+   "tp2": 255.2,
+   "tp3": 219.91
   }
  ]
 }
