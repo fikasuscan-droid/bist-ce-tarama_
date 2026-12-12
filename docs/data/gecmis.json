@@ -1,85 +1,5 @@
 [
  {
-  "sembol": "KCHOL",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "SOKM",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "TKFEN",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "ULKER",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "ZOREN",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "BAKAB",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "CMBTN",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
-  "sembol": "DGATE",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.7x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-09",
-  "zaman": "2026-12-09 01:21"
- },
- {
   "sembol": "EGGUB",
   "fiyat": NaN,
   "yon": "AL",
@@ -5010,5 +4930,85 @@
   "sistem": "donus",
   "tarih": "2026-12-11",
   "zaman": "2026-12-11 07:41"
+ },
+ {
+  "sembol": "EUKYO",
+  "fiyat": 8.94,
+  "yon": "AL",
+  "tur": "GUCLU AL (CE+EMA200+ADX)",
+  "detay": "EMA: UST | ADX: 33.6",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "TSKB",
+  "fiyat": 8.47,
+  "yon": "SAT",
+  "tur": "GUCLU SAT (CE+EMA200+ADX)",
+  "detay": "EMA: ALT | ADX: 33.1",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "IDGYO",
+  "fiyat": 2.13,
+  "yon": "SAT",
+  "tur": "GUCLU SAT (CE+EMA200+ADX)",
+  "detay": "EMA: ALT | ADX: 38.0",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "IHLGM",
+  "fiyat": 1.13,
+  "yon": "SAT",
+  "tur": "GUCLU SAT (CE+EMA200+ADX)",
+  "detay": "EMA: ALT | ADX: 43.5",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "KNFRT",
+  "fiyat": 10.19,
+  "yon": "AL",
+  "tur": "ZAYIF AL (Sadece CE)",
+  "detay": "ADX: 32.1",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "AKSGY",
+  "fiyat": 7.87,
+  "yon": "SAT",
+  "tur": "ZAYIF SAT (Sadece CE)",
+  "detay": "ADX: 41.4",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "ALBRK",
+  "fiyat": 6.99,
+  "yon": "SAT",
+  "tur": "ZAYIF SAT (Sadece CE)",
+  "detay": "ADX: 29.4",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
+ },
+ {
+  "sembol": "RYSAS",
+  "fiyat": 22.2,
+  "yon": "SAT",
+  "tur": "ZAYIF SAT (Sadece CE)",
+  "detay": "ADX: 18.2",
+  "sistem": "haftalik_ce",
+  "tarih": "2026-12-12",
+  "zaman": "2026-12-12 07:20"
  }
 ]
