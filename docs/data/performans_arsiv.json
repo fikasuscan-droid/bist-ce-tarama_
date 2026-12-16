@@ -1,203 +1,5 @@
 [
  {
-  "sistem": "doji_haftalik",
-  "sembol": "PNSUT",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 10.72,
-  "t1": -0.93,
-  "t3": -1.87,
-  "t5": 3.08,
-  "tamamlandi": true
- },
- {
-  "sistem": "tavan",
-  "sembol": "NETAS",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 99.15,
-  "t1": 8.22,
-  "t3": -7.51,
-  "t5": -6.81,
-  "tamamlandi": true
- },
- {
-  "sistem": "tavan",
-  "sembol": "BJKAS",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 2.94,
-  "t1": -6.8,
-  "t3": -8.5,
-  "t5": -16.67,
-  "tamamlandi": true
- },
- {
-  "sistem": "tavan",
-  "sembol": "PAGYO",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 168.6,
-  "t1": -8.6,
-  "t3": -10.32,
-  "t5": -9.55,
-  "tamamlandi": true
- },
- {
-  "sistem": "tavan",
-  "sembol": "NIBAS",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 3.85,
-  "t1": -2.6,
-  "t3": 17.66,
-  "t5": 14.29,
-  "tamamlandi": true
- },
- {
-  "sistem": "tavan",
-  "sembol": "SANEL",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 64.1,
-  "t1": -6.47,
-  "t3": -9.67,
-  "t5": -12.87,
-  "tamamlandi": true
- },
- {
-  "sistem": "tavan",
-  "sembol": "HATEK",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 14.11,
-  "t1": -7.51,
-  "t3": -8.43,
-  "t5": -6.8,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "AVHOL",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 36.0,
-  "t1": 0.28,
-  "t3": -1.67,
-  "t5": 1.33,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "EUHOL",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 11.23,
-  "t1": 3.12,
-  "t3": -3.56,
-  "t5": -8.28,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "VANGD",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 102.3,
-  "t1": 0.88,
-  "t3": 0.2,
-  "t5": -0.59,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "SISE",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 39.9,
-  "t1": -0.4,
-  "t3": 0.85,
-  "t5": 0.6,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "ALFAS",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 42.24,
-  "t1": 1.14,
-  "t3": -1.94,
-  "t5": -1.23,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "ALTNY",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 19.21,
-  "t1": -2.13,
-  "t3": -6.72,
-  "t5": -3.75,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "ASUZU",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 48.3,
-  "t1": 2.9,
-  "t3": 2.9,
-  "t5": 1.12,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "DAPGM",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 8.87,
-  "t1": -3.04,
-  "t3": -4.74,
-  "t5": -3.04,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "DEVA",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 84.0,
-  "t1": 0.36,
-  "t3": 8.69,
-  "t5": 9.05,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "DMSAS",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 9.01,
-  "t1": 0.22,
-  "t3": -0.78,
-  "t5": -0.11,
-  "tamamlandi": true
- },
- {
-  "sistem": "donus",
-  "sembol": "DOKTA",
-  "tarih": "2026-08-21",
-  "yon": "AL",
-  "fiyat": 23.56,
-  "t1": 1.27,
-  "t3": -0.17,
-  "t5": -2.12,
-  "tamamlandi": true
- },
- {
   "sistem": "donus",
   "sembol": "EUKYO",
   "tarih": "2026-08-21",
@@ -21532,7 +21334,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 9.44,
-  "t1": null,
+  "t1": 6.25,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21543,7 +21345,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 1.18,
-  "t1": null,
+  "t1": 0.85,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21554,7 +21356,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 0.83,
-  "t1": null,
+  "t1": -1.2,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21565,7 +21367,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 2.15,
-  "t1": null,
+  "t1": -1.4,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21576,7 +21378,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 3.01,
-  "t1": null,
+  "t1": -2.66,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21587,7 +21389,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 7.91,
-  "t1": null,
+  "t1": 0.13,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21598,7 +21400,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 4085.0,
-  "t1": null,
+  "t1": 0.31,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21609,7 +21411,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 101.5,
-  "t1": null,
+  "t1": 0.39,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21620,7 +21422,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 346.0,
-  "t1": null,
+  "t1": -2.1,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21631,7 +21433,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 138.6,
-  "t1": null,
+  "t1": 9.67,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21642,7 +21444,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 16.35,
-  "t1": null,
+  "t1": -1.96,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21653,7 +21455,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 0.94,
-  "t1": null,
+  "t1": -0.0,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21664,7 +21466,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 140.4,
-  "t1": null,
+  "t1": -4.27,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21675,7 +21477,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 14.59,
-  "t1": null,
+  "t1": 7.2,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21686,7 +21488,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 5.09,
-  "t1": null,
+  "t1": 9.82,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21697,7 +21499,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 5.68,
-  "t1": null,
+  "t1": 7.39,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21708,7 +21510,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 6.4,
-  "t1": null,
+  "t1": -3.91,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21719,7 +21521,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 5.39,
-  "t1": null,
+  "t1": 6.86,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21730,7 +21532,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 9.85,
-  "t1": null,
+  "t1": 1.93,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21741,7 +21543,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 46.66,
-  "t1": null,
+  "t1": 9.3,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21752,7 +21554,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 16.65,
-  "t1": null,
+  "t1": 9.97,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21763,7 +21565,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 66.8,
-  "t1": null,
+  "t1": -1.12,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21774,7 +21576,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 104.6,
-  "t1": null,
+  "t1": -0.48,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21785,7 +21587,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 79.4,
-  "t1": null,
+  "t1": -1.2,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21796,7 +21598,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 30.32,
-  "t1": null,
+  "t1": -0.46,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21807,7 +21609,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 91.15,
-  "t1": null,
+  "t1": 0.93,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21818,7 +21620,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 9.78,
-  "t1": null,
+  "t1": -0.2,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21829,7 +21631,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 1291.0,
-  "t1": null,
+  "t1": -2.79,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21840,7 +21642,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 4.15,
-  "t1": null,
+  "t1": -0.96,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21851,7 +21653,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 25.98,
-  "t1": null,
+  "t1": -2.23,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21862,7 +21664,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 181.2,
-  "t1": null,
+  "t1": -0.5,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21873,7 +21675,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 17.65,
-  "t1": null,
+  "t1": -0.17,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21884,7 +21686,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 314.75,
-  "t1": null,
+  "t1": 2.3,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21895,7 +21697,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 2.67,
-  "t1": null,
+  "t1": -1.5,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21906,7 +21708,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 138.0,
-  "t1": null,
+  "t1": 10.14,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21917,7 +21719,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 5.68,
-  "t1": null,
+  "t1": -7.39,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21928,7 +21730,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 7.6,
-  "t1": null,
+  "t1": -0.13,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21939,7 +21741,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 16.33,
-  "t1": null,
+  "t1": -1.84,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21950,7 +21752,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 8.92,
-  "t1": null,
+  "t1": -0.22,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21961,7 +21763,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 2.05,
-  "t1": null,
+  "t1": -2.44,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21972,7 +21774,7 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 21.36,
-  "t1": null,
+  "t1": 0.37,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21983,7 +21785,7 @@
   "tarih": "2026-12-15",
   "yon": "SAT",
   "fiyat": 18.15,
-  "t1": null,
+  "t1": -4.35,
   "t3": null,
   "t5": null,
   "tamamlandi": false
@@ -21994,6 +21796,204 @@
   "tarih": "2026-12-15",
   "yon": "AL",
   "fiyat": 6.05,
+  "t1": -0.99,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "doji_gunluk",
+  "sembol": "SDTTR",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 9.92,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "doji_gunluk",
+  "sembol": "PAPIL",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 5.3,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "doji_gunluk",
+  "sembol": "ENJSA",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 101.9,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "BANVT",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 152.0,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "PLTUR",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 15.64,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "DOHOL",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 18.31,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "RALYH",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 5.59,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "PRZMA",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 5.44,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "ANGEN",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 7.19,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "SKYLP",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 49.0,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "DGNMO",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 6.1,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "EMKEL",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 5.76,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "IZFAS",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 10.02,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "KRTEK",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 4.64,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "DERHL",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 0.97,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "SANEL",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 28.4,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "BVSAN",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 51.05,
+  "t1": null,
+  "t3": null,
+  "t5": null,
+  "tamamlandi": false
+ },
+ {
+  "sistem": "tavan",
+  "sembol": "EBEBK",
+  "tarih": "2026-12-16",
+  "yon": "AL",
+  "fiyat": 64.25,
   "t1": null,
   "t3": null,
   "t5": null,
