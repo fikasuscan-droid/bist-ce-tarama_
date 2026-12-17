@@ -1,5 +1,61 @@
 {
  "sistem": "doji_gunluk",
- "zaman": "2026-12-16 22:36",
- "sinyaller": []
+ "zaman": "2026-12-17 19:42",
+ "sinyaller": [
+  {
+   "sembol": "FENER",
+   "fiyat": 1.7,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 0.9x",
+   "sl": 1.67,
+   "tp1": 1.78,
+   "tp2": 1.83,
+   "tp3": 1.91
+  },
+  {
+   "sembol": "KMPUR",
+   "fiyat": 10.54,
+   "yon": "AL",
+   "tur": "DONUS AL ONAYLANDI",
+   "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 0.4x",
+   "sl": 10.17,
+   "tp1": 11.27,
+   "tp2": 11.75,
+   "tp3": 12.47
+  },
+  {
+   "sembol": "BANVT",
+   "fiyat": 132.5,
+   "yon": "SAT",
+   "tur": "DONUS SAT ONAYLANDI",
+   "detay": "Doji | CE: YUKARI | Hacim: 4.1x",
+   "sl": 152.8,
+   "tp1": 119.6,
+   "tp2": 111.0,
+   "tp3": 98.1
+  },
+  {
+   "sembol": "MPARK",
+   "fiyat": 442.0,
+   "yon": "SAT",
+   "tur": "DONUS SAT ONAYLANDI",
+   "detay": "Mezartas Doji | CE: YUKARI | Hacim: 1.2x",
+   "sl": 451.0,
+   "tp1": 422.47,
+   "tp2": 409.46,
+   "tp3": 389.93
+  },
+  {
+   "sembol": "INFO",
+   "fiyat": 0.9,
+   "yon": "SAT",
+   "tur": "DONUS SAT ONAYLANDI",
+   "detay": "Doji | CE: YUKARI | Hacim: 0.7x",
+   "sl": 1.0,
+   "tp1": 0.77,
+   "tp2": 0.68,
+   "tp3": 0.55
+  }
+ ]
 }
