@@ -1,35 +1,44 @@
 {
- "toplam_kayit": 176,
+ "toplam_kayit": 494,
  "genel": {
   "t1_ort": NaN,
-  "t1_basari": 5.1,
+  "t1_basari": 2.6,
   "t3_ort": NaN,
   "t3_basari": 0.0,
   "t5_ort": null,
   "t5_basari": null
  },
+ "kalite_3": {
+  "adet": 1,
+  "t1_ort": -12.83,
+  "t1_basari": 0.0,
+  "t3_ort": null,
+  "t3_basari": null,
+  "t5_ort": null,
+  "t5_basari": null
+ },
  "kalite_2": {
-  "adet": 2,
-  "t1_ort": 3.66,
-  "t1_basari": 50.0,
+  "adet": 11,
+  "t1_ort": NaN,
+  "t1_basari": 9.1,
   "t3_ort": null,
   "t3_basari": null,
   "t5_ort": null,
   "t5_basari": null
  },
  "kalite_1": {
-  "adet": 4,
-  "t1_ort": 3.99,
-  "t1_basari": 75.0,
+  "adet": 103,
+  "t1_ort": NaN,
+  "t1_basari": 2.9,
   "t3_ort": null,
   "t3_basari": null,
   "t5_ort": null,
   "t5_basari": null
  },
  "kalite_0": {
-  "adet": 170,
+  "adet": 379,
   "t1_ort": NaN,
-  "t1_basari": 2.9,
+  "t1_basari": 2.4,
   "t3_ort": NaN,
   "t3_basari": 0.0,
   "t5_ort": null,

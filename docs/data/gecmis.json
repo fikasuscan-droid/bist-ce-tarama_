@@ -1,65 +1,5 @@
 [
  {
-  "sembol": "ZOREN",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.5x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "ATATP",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.5x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "BAKAB",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.5x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "BURCE",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.5x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "DERIM",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.5x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "DESPC",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.5x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
   "sembol": "ESEN",
   "fiyat": NaN,
   "yon": "AL",
@@ -5066,5 +5006,65 @@
   "sistem": "doji_gunluk",
   "tarih": "2026-12-17",
   "zaman": "2026-12-17 19:42"
+ },
+ {
+  "sembol": "DURDO",
+  "fiyat": 4.54,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.93)",
+  "detay": "Hacim: 2.5x | Puan: 1/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:47"
+ },
+ {
+  "sembol": "ATATP",
+  "fiyat": 190.0,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.83)",
+  "detay": "Hacim: 2.1x | Puan: 1/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:47"
+ },
+ {
+  "sembol": "SELEC",
+  "fiyat": 100.7,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.93)",
+  "detay": "Hacim: 0.9x | Puan: 1/3 | CE YUK",
+  "sistem": "tavan",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:47"
+ },
+ {
+  "sembol": "EUHOL",
+  "fiyat": 4.51,
+  "yon": "AL",
+  "tur": "TAVAN (%+10.00)",
+  "detay": "Hacim: 1.4x | Puan: 0/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:47"
+ },
+ {
+  "sembol": "NETAS",
+  "fiyat": 46.64,
+  "yon": "AL",
+  "tur": "TAVAN (%+10.00)",
+  "detay": "Hacim: 0.3x | Puan: 0/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:47"
+ },
+ {
+  "sembol": "SMART",
+  "fiyat": 20.34,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.95)",
+  "detay": "Hacim: 0.3x | Puan: 0/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:47"
  }
 ]
