@@ -1,5 +1,41 @@
 {
  "sistem": "aksam_al",
- "zaman": "2026-12-16 22:15",
- "sinyaller": []
+ "zaman": "2026-12-17 19:10",
+ "sinyaller": [
+  {
+   "sembol": "TSKB",
+   "fiyat": 8.64,
+   "yon": "AL",
+   "tur": "GUCLU - CE + Hacim + Yukselis",
+   "detay": "Degisim: %1.05 | Hacim: 2.8x | Sabah %2-3 gorunce sat"
+  },
+  {
+   "sembol": "BRYAT",
+   "fiyat": 1222.0,
+   "yon": "AL",
+   "tur": "GUCLU - CE + Hacim + Yukselis",
+   "detay": "Degisim: %4.53 | Hacim: 2.1x | Sabah %2-3 gorunce sat"
+  },
+  {
+   "sembol": "KLKIM",
+   "fiyat": 18.47,
+   "yon": "AL",
+   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+   "detay": "Degisim: %7.2 | Hacim: 3.2x"
+  },
+  {
+   "sembol": "ISCTR",
+   "fiyat": 11.07,
+   "yon": "AL",
+   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+   "detay": "Degisim: %0.54 | Hacim: 2.1x"
+  },
+  {
+   "sembol": "ENJSA",
+   "fiyat": 106.0,
+   "yon": "AL",
+   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+   "detay": "Degisim: %5.89 | Hacim: 2.0x"
+  }
+ ]
 }

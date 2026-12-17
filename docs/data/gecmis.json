@@ -1,55 +1,5 @@
 [
  {
-  "sembol": "PLTUR",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.6x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "SILVR",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.6x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "SMRTG",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.6x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "USAK",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.6x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "VAKKO",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.6x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
   "sembol": "YATAS",
   "fiyat": NaN,
   "yon": "AL",
@@ -5046,5 +4996,55 @@
   "sistem": "donus",
   "tarih": "2026-12-16",
   "zaman": "2026-12-16 22:42"
+ },
+ {
+  "sembol": "TSKB",
+  "fiyat": 8.64,
+  "yon": "AL",
+  "tur": "GUCLU - CE + Hacim + Yukselis",
+  "detay": "Degisim: %1.05 | Hacim: 2.8x | Sabah %2-3 gorunce sat",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:10"
+ },
+ {
+  "sembol": "BRYAT",
+  "fiyat": 1222.0,
+  "yon": "AL",
+  "tur": "GUCLU - CE + Hacim + Yukselis",
+  "detay": "Degisim: %4.53 | Hacim: 2.1x | Sabah %2-3 gorunce sat",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:10"
+ },
+ {
+  "sembol": "KLKIM",
+  "fiyat": 18.47,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %7.2 | Hacim: 3.2x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:10"
+ },
+ {
+  "sembol": "ISCTR",
+  "fiyat": 11.07,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %0.54 | Hacim: 2.1x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:10"
+ },
+ {
+  "sembol": "ENJSA",
+  "fiyat": 106.0,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %5.89 | Hacim: 2.0x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-17",
+  "zaman": "2026-12-17 19:10"
  }
 ]
