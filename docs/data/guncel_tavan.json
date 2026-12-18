@@ -1,48 +1,41 @@
 {
  "sistem": "tavan",
- "zaman": "2026-12-17 19:47",
+ "zaman": "2026-12-18 19:49",
  "sinyaller": [
   {
-   "sembol": "DURDO",
-   "fiyat": 4.54,
+   "sembol": "FLAP",
+   "fiyat": 2.7,
    "yon": "AL",
-   "tur": "TAVAN (%+9.93)",
-   "detay": "Hacim: 2.5x | Puan: 1/3"
+   "tur": "TAVAN (%+9.76)",
+   "detay": "Hacim: 2.2x | Puan: 3/3 | EMA200 UST | CE YUK"
   },
   {
-   "sembol": "ATATP",
-   "fiyat": 190.0,
+   "sembol": "MERKO",
+   "fiyat": 1.13,
    "yon": "AL",
-   "tur": "TAVAN (%+9.83)",
-   "detay": "Hacim: 2.1x | Puan: 1/3"
+   "tur": "TAVAN (%+9.71)",
+   "detay": "Hacim: 2.6x | Puan: 2/3 | CE YUK"
   },
   {
-   "sembol": "SELEC",
-   "fiyat": 100.7,
+   "sembol": "OYLUM",
+   "fiyat": 6.13,
    "yon": "AL",
-   "tur": "TAVAN (%+9.93)",
-   "detay": "Hacim: 0.9x | Puan: 1/3 | CE YUK"
+   "tur": "TAVAN (%+9.86)",
+   "detay": "Hacim: 2.7x | Puan: 1/3"
   },
   {
-   "sembol": "EUHOL",
-   "fiyat": 4.51,
+   "sembol": "DGNMO",
+   "fiyat": 6.18,
    "yon": "AL",
-   "tur": "TAVAN (%+10.00)",
-   "detay": "Hacim: 1.4x | Puan: 0/3"
+   "tur": "TAVAN (%+9.96)",
+   "detay": "Hacim: 1.0x | Puan: 1/3 | CE YUK"
   },
   {
-   "sembol": "NETAS",
-   "fiyat": 46.64,
+   "sembol": "IDGYO",
+   "fiyat": 2.4,
    "yon": "AL",
-   "tur": "TAVAN (%+10.00)",
-   "detay": "Hacim: 0.3x | Puan: 0/3"
-  },
-  {
-   "sembol": "SMART",
-   "fiyat": 20.34,
-   "yon": "AL",
-   "tur": "TAVAN (%+9.95)",
-   "detay": "Hacim: 0.3x | Puan: 0/3"
+   "tur": "GUCLU YUKSELIS (%+9.09)",
+   "detay": "Hacim: 0.2x | Puan: 0/3"
   }
  ]
 }

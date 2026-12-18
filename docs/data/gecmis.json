@@ -1,55 +1,5 @@
 [
  {
-  "sembol": "MAALT",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "MARTI",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "MERKO",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "METRO",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "NETAS",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
   "sembol": "NUGYO",
   "fiyat": NaN,
   "yon": "AL",
@@ -5106,5 +5056,55 @@
   "sistem": "doji_haftalik",
   "tarih": "2026-12-18",
   "zaman": "2026-12-18 19:44"
+ },
+ {
+  "sembol": "FLAP",
+  "fiyat": 2.7,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.76)",
+  "detay": "Hacim: 2.2x | Puan: 3/3 | EMA200 UST | CE YUK",
+  "sistem": "tavan",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:49"
+ },
+ {
+  "sembol": "MERKO",
+  "fiyat": 1.13,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.71)",
+  "detay": "Hacim: 2.6x | Puan: 2/3 | CE YUK",
+  "sistem": "tavan",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:49"
+ },
+ {
+  "sembol": "OYLUM",
+  "fiyat": 6.13,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.86)",
+  "detay": "Hacim: 2.7x | Puan: 1/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:49"
+ },
+ {
+  "sembol": "DGNMO",
+  "fiyat": 6.18,
+  "yon": "AL",
+  "tur": "TAVAN (%+9.96)",
+  "detay": "Hacim: 1.0x | Puan: 1/3 | CE YUK",
+  "sistem": "tavan",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:49"
+ },
+ {
+  "sembol": "IDGYO",
+  "fiyat": 2.4,
+  "yon": "AL",
+  "tur": "GUCLU YUKSELIS (%+9.09)",
+  "detay": "Hacim: 0.2x | Puan: 0/3",
+  "sistem": "tavan",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:49"
  }
 ]
