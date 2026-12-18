@@ -1,25 +1,5 @@
 [
  {
-  "sembol": "KSTUR",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "KUTPO",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.3x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
   "sembol": "MAALT",
   "fiyat": NaN,
   "yon": "AL",
@@ -5098,5 +5078,33 @@
   "sistem": "doji_gunluk",
   "tarih": "2026-12-18",
   "zaman": "2026-12-18 19:42"
+ },
+ {
+  "sembol": "MGROS",
+  "fiyat": 415.0,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 1.0x",
+  "sl": 382.75,
+  "tp1": 472.04,
+  "tp2": 510.06,
+  "tp3": 567.1,
+  "sistem": "doji_haftalik",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:44"
+ },
+ {
+  "sembol": "KLSER",
+  "fiyat": 14.61,
+  "yon": "AL",
+  "tur": "DONUS AL ONAYLANDI",
+  "detay": "Dragonfly Doji | CE: ASAGI | Hacim: 0.9x",
+  "sl": 13.21,
+  "tp1": 18.06,
+  "tp2": 20.36,
+  "tp3": 23.81,
+  "sistem": "doji_haftalik",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:44"
  }
 ]
