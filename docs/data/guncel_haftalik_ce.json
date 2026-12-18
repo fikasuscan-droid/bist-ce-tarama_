@@ -1,62 +1,83 @@
 {
  "sistem": "haftalik_ce",
- "zaman": "2026-12-12 07:20",
+ "zaman": "2026-12-18 19:23",
  "sinyaller": [
   {
-   "sembol": "EUKYO",
-   "fiyat": 8.94,
+   "sembol": "TOASO",
+   "fiyat": 288.0,
    "yon": "AL",
    "tur": "GUCLU AL (CE+EMA200+ADX)",
-   "detay": "EMA: UST | ADX: 33.6"
+   "detay": "EMA: UST | ADX: 25.7"
   },
   {
-   "sembol": "TSKB",
-   "fiyat": 8.47,
-   "yon": "SAT",
-   "tur": "GUCLU SAT (CE+EMA200+ADX)",
-   "detay": "EMA: ALT | ADX: 33.1"
-  },
-  {
-   "sembol": "IDGYO",
-   "fiyat": 2.13,
-   "yon": "SAT",
-   "tur": "GUCLU SAT (CE+EMA200+ADX)",
-   "detay": "EMA: ALT | ADX: 38.0"
-  },
-  {
-   "sembol": "IHLGM",
-   "fiyat": 1.13,
-   "yon": "SAT",
-   "tur": "GUCLU SAT (CE+EMA200+ADX)",
-   "detay": "EMA: ALT | ADX: 43.5"
-  },
-  {
-   "sembol": "KNFRT",
-   "fiyat": 10.19,
+   "sembol": "ETILR",
+   "fiyat": 6.33,
    "yon": "AL",
-   "tur": "ZAYIF AL (Sadece CE)",
-   "detay": "ADX: 32.1"
+   "tur": "GUCLU AL (CE+EMA200+ADX)",
+   "detay": "EMA: UST | ADX: 26.5"
   },
   {
-   "sembol": "AKSGY",
-   "fiyat": 7.87,
+   "sembol": "KONTR",
+   "fiyat": 1.79,
    "yon": "SAT",
-   "tur": "ZAYIF SAT (Sadece CE)",
-   "detay": "ADX: 41.4"
+   "tur": "GUCLU SAT (CE+EMA200+ADX)",
+   "detay": "EMA: ALT | ADX: 28.1"
   },
   {
-   "sembol": "ALBRK",
-   "fiyat": 6.99,
+   "sembol": "IHYAY",
+   "fiyat": 0.74,
    "yon": "SAT",
-   "tur": "ZAYIF SAT (Sadece CE)",
-   "detay": "ADX: 29.4"
+   "tur": "GUCLU SAT (CE+EMA200+ADX)",
+   "detay": "EMA: ALT | ADX: 36.7"
   },
   {
-   "sembol": "RYSAS",
-   "fiyat": 22.2,
+   "sembol": "MMCAS",
+   "fiyat": 10.67,
+   "yon": "SAT",
+   "tur": "GUCLU SAT (CE+EMA200+ADX)",
+   "detay": "EMA: ALT | ADX: 42.6"
+  },
+  {
+   "sembol": "SEGYO",
+   "fiyat": 2.14,
+   "yon": "SAT",
+   "tur": "GUCLU SAT (CE+EMA200+ADX)",
+   "detay": "EMA: ALT | ADX: 42.0"
+  },
+  {
+   "sembol": "ENJSA",
+   "fiyat": 104.8,
    "yon": "SAT",
    "tur": "ZAYIF SAT (Sadece CE)",
-   "detay": "ADX: 18.2"
+   "detay": "ADX: 22.9"
+  },
+  {
+   "sembol": "OTKAR",
+   "fiyat": 311.5,
+   "yon": "SAT",
+   "tur": "ZAYIF SAT (Sadece CE)",
+   "detay": "ADX: 11.2"
+  },
+  {
+   "sembol": "DGNMO",
+   "fiyat": 6.18,
+   "yon": "SAT",
+   "tur": "ZAYIF SAT (Sadece CE)",
+   "detay": "ADX: 24.2"
+  },
+  {
+   "sembol": "DURDO",
+   "fiyat": 4.59,
+   "yon": "SAT",
+   "tur": "ZAYIF SAT (Sadece CE)",
+   "detay": "ADX: 27.8"
+  },
+  {
+   "sembol": "METRO",
+   "fiyat": 7.56,
+   "yon": "SAT",
+   "tur": "ZAYIF SAT (Sadece CE)",
+   "detay": "ADX: 20.9"
   }
  ]
 }
