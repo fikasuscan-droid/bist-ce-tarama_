@@ -1,75 +1,5 @@
 [
  {
-  "sembol": "VESTL",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "AKSGY",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "AVHOL",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "BARMA",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "BURVA",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "BVSAN",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
-  "sembol": "COSMO",
-  "fiyat": NaN,
-  "yon": "AL",
-  "tur": "GUCLU YUKSELIS (%+nan)",
-  "detay": "Hacim: 0.4x | Puan: 0/3",
-  "sistem": "tavan",
-  "tarih": "2026-12-12",
-  "zaman": "2026-12-12 07:45"
- },
- {
   "sembol": "FONET",
   "fiyat": NaN,
   "yon": "AL",
@@ -5066,5 +4996,75 @@
   "sistem": "donus",
   "tarih": "2026-12-17",
   "zaman": "2026-12-17 19:49"
+ },
+ {
+  "sembol": "TTRAK",
+  "fiyat": 353.75,
+  "yon": "AL",
+  "tur": "GUCLU - CE + Hacim + Yukselis",
+  "detay": "Degisim: %3.36 | Hacim: 2.6x | Sabah %2-3 gorunce sat",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
+ },
+ {
+  "sembol": "ZOREN",
+  "fiyat": 1.16,
+  "yon": "AL",
+  "tur": "GUCLU - CE + Hacim + Yukselis",
+  "detay": "Degisim: %0.87 | Hacim: 2.3x | Sabah %2-3 gorunce sat",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
+ },
+ {
+  "sembol": "VESTL",
+  "fiyat": 12.4,
+  "yon": "AL",
+  "tur": "GUCLU - CE + Hacim + Yukselis",
+  "detay": "Degisim: %3.33 | Hacim: 2.1x | Sabah %2-3 gorunce sat",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
+ },
+ {
+  "sembol": "SASA",
+  "fiyat": 1.28,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %2.4 | Hacim: 3.1x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
+ },
+ {
+  "sembol": "FROTO",
+  "fiyat": 63.15,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %2.43 | Hacim: 2.6x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
+ },
+ {
+  "sembol": "BIENY",
+  "fiyat": 12.87,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %2.63 | Hacim: 2.5x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
+ },
+ {
+  "sembol": "VESBE",
+  "fiyat": 3.15,
+  "yon": "AL",
+  "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+  "detay": "Degisim: %4.3 | Hacim: 2.3x",
+  "sistem": "aksam_al",
+  "tarih": "2026-12-18",
+  "zaman": "2026-12-18 19:08"
  }
 ]

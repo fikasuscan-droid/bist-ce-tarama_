@@ -1,41 +1,55 @@
 {
  "sistem": "aksam_al",
- "zaman": "2026-12-17 19:10",
+ "zaman": "2026-12-18 19:08",
  "sinyaller": [
   {
-   "sembol": "TSKB",
-   "fiyat": 8.64,
+   "sembol": "TTRAK",
+   "fiyat": 353.75,
    "yon": "AL",
    "tur": "GUCLU - CE + Hacim + Yukselis",
-   "detay": "Degisim: %1.05 | Hacim: 2.8x | Sabah %2-3 gorunce sat"
+   "detay": "Degisim: %3.36 | Hacim: 2.6x | Sabah %2-3 gorunce sat"
   },
   {
-   "sembol": "BRYAT",
-   "fiyat": 1222.0,
+   "sembol": "ZOREN",
+   "fiyat": 1.16,
    "yon": "AL",
    "tur": "GUCLU - CE + Hacim + Yukselis",
-   "detay": "Degisim: %4.53 | Hacim: 2.1x | Sabah %2-3 gorunce sat"
+   "detay": "Degisim: %0.87 | Hacim: 2.3x | Sabah %2-3 gorunce sat"
   },
   {
-   "sembol": "KLKIM",
-   "fiyat": 18.47,
+   "sembol": "VESTL",
+   "fiyat": 12.4,
    "yon": "AL",
-   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
-   "detay": "Degisim: %7.2 | Hacim: 3.2x"
+   "tur": "GUCLU - CE + Hacim + Yukselis",
+   "detay": "Degisim: %3.33 | Hacim: 2.1x | Sabah %2-3 gorunce sat"
   },
   {
-   "sembol": "ISCTR",
-   "fiyat": 11.07,
+   "sembol": "SASA",
+   "fiyat": 1.28,
    "yon": "AL",
    "tur": "NORMAL - Hacim + Yukselis (CE ters)",
-   "detay": "Degisim: %0.54 | Hacim: 2.1x"
+   "detay": "Degisim: %2.4 | Hacim: 3.1x"
   },
   {
-   "sembol": "ENJSA",
-   "fiyat": 106.0,
+   "sembol": "FROTO",
+   "fiyat": 63.15,
    "yon": "AL",
    "tur": "NORMAL - Hacim + Yukselis (CE ters)",
-   "detay": "Degisim: %5.89 | Hacim: 2.0x"
+   "detay": "Degisim: %2.43 | Hacim: 2.6x"
+  },
+  {
+   "sembol": "BIENY",
+   "fiyat": 12.87,
+   "yon": "AL",
+   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+   "detay": "Degisim: %2.63 | Hacim: 2.5x"
+  },
+  {
+   "sembol": "VESBE",
+   "fiyat": 3.15,
+   "yon": "AL",
+   "tur": "NORMAL - Hacim + Yukselis (CE ters)",
+   "detay": "Degisim: %4.3 | Hacim: 2.3x"
   }
  ]
 }
